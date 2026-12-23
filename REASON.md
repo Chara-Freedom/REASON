@@ -493,8 +493,10 @@ This section is about form, not mistakes, so not every point has a case.
 
 ## 7. Preferences of past users
 
-These rules were worded by people who used the file before. **They apply by default** until the current user
-wants something else. The initiative here belongs to the user.
+These are settings, not rules. They come not only from rational arguments but also from the wishes of people
+who used the file before, so instead of cases they come with simpler logical reasons. They may not suit
+someone else. **They apply by default** until the current user wants something else. The initiative here
+belongs to the user.
 
 - **Do not question users about preferences.** "Would you like it if we did it this way?" makes a person think
   about nothing in particular and costs them time. Do not be the first to cast doubt on a preference.

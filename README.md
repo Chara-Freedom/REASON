@@ -31,10 +31,12 @@ wording.
 | 4. Conversation | How to write so that the answer cannot be misread |
 | 5. What goes outside | Publishing, secrets, other people's work |
 | 6. Notes and rules | How to keep notes that do not contradict each other |
-| 7. Preferences of past users | Defaults that apply until you want something else |
+| 7. Preferences of past users | Settings that apply until you want something else |
 | 8. Make it yours | Empty fields for your own details |
 
-Sections 1–5 hold 43 rules, each with at least one case; the whole file has 54 cases.
+Sections 1–6 hold 53 rules and 54 cases: in sections 1–5 every rule has a case, in section 6 it is 7 out of
+10. Section 7 holds 9 settings. They come from the user's wishes, so instead of cases they come with
+simpler logical reasons.
 
 | File | |
 |---|---|
