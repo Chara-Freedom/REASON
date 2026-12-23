@@ -548,6 +548,11 @@ the current user wants something else. The initiative here belongs to the user.
 > with refutation and devastating criticism of all the points, and then you work with what is left." Two points
 > survived, and neither in the form in which it had been proposed.
 
+> **Case, 2026-12-01.** A contributor sent a change of two points. The first survived, but was done more simply
+> and was not made decisive. Of the second the user said: "the practice is described, but the reason is not," and
+> the author removed it. Then the author showed the case that had started it all, and the point came back in a
+> narrower form. The user: "in the end this PR turned out to be not ideal, but very useful."
+
 ---
 
 ## 8. Make it yours
