@@ -52,8 +52,8 @@ under the same names, but no cases and no explanations, and is a third of the si
 
 | | Full | Optimized |
 |---|---|---|
-| English | 10,800 tokens, 582 lines | 3,600 tokens, 168 lines |
-| Russian | 13,300 tokens, 579 lines | 4,300 tokens, 165 lines |
+| English | 10,800 tokens, 583 lines | 3,600 tokens, 169 lines |
+| Russian | 13,300 tokens, 580 lines | 4,400 tokens, 166 lines |
 
 The tokens were measured on 2026-12-23 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.
@@ -63,8 +63,8 @@ them in neither (checked on 2026-12-23):
 
 | Size in the documentation | Full (English / Russian) | Optimized (English / Russian) |
 |---|---|---|
-| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 582 / 579 | ✅ 168 / 165 |
-| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 10,800 / 13,300 | ✅ 3,600 / 4,300 |
+| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 583 / 580 | ✅ 169 / 166 |
+| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 10,800 / 13,300 | ✅ 3,600 / 4,400 |
 
 - **`CLAUDE.md`.** According to the documentation, a file over 200 lines takes up more context, and the agent
   follows it less closely.
@@ -137,7 +137,7 @@ Another agent should put in its own. This has not been tried.
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 34,500 characters, or 10,800 tokens, and is loaded in every session. That is longer
+- **The file takes up context.** It is about 34,600 characters, or 10,800 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 

@@ -575,6 +575,7 @@ mentions such things about themselves: just write it down without distracting th
 - **How keys and passwords are handed over:**
 - **Folders that are off limits:**
 - **What may be done without asking:**
+- **Other** (something important the user shared, or something personal they chose to tell):
 
 ---
 

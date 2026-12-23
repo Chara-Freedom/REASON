@@ -161,6 +161,7 @@ or passwords here. Clear this section before giving the file to others.
 - **How keys and passwords are handed over:**
 - **Folders that are off limits:**
 - **What may be done without asking:**
+- **Other** (important or personal things the user chose to share):
 
 <!--
 This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of
