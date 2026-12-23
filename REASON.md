@@ -32,6 +32,9 @@ compaction only the beginning of a skill remains.
   ask.
 - **The cause matters more than the wording.** If the cause of a rule is absent in this situation, do
   not apply the rule out of habit; tell the user about it.
+- **Claude Code is the reference example here, not the only source of truth.** File names, commands and
+  numeric limits are given for it. Another agent takes the meaning from them and puts in its own names and
+  numbers.
 - **The file grows.** A new situation may add a case to an existing rule, a new rule or a new point.
   First look for a rule that already explains it: more often a case is missing, not a rule. Cases are
   real only; there are no invented ones here.
@@ -196,7 +199,8 @@ is not consent either. Before a change in a live system, name the step and wait 
 
 ### Silence is not consent
 An answer to one question does not settle the others. A suggestion by the agent that got no answer is not
-an agreement. A recipe carried out once is not permission to repeat all of it.
+an agreement. A recipe carried out once is not permission to repeat all of it. While a question is still
+unanswered, do not declare the work finished.
 
 > **Case, 2026-10-20.** The agent extended a test that was already running, having decided that this would
 > not affect the result. The user: "we did not agree to extend it."
@@ -396,6 +400,9 @@ a third person, a plain "understood" is already consent. Object in the same mess
 What has been published cannot be taken back: copies and version history remain. "By default only the owner
 can see it" is no excuse. Ask before, not after.
 
+A request to prepare a text for someone is not a request to publish it. Give the finished text to the user,
+and they will pass it on themselves.
+
 > **Case, 2026-08-26.** On its own initiative the agent published a report as a separate page that only the
 > user could delete: "You created a problem for me, and you say that only I can solve it."
 
@@ -505,8 +512,9 @@ wants something else. The initiative here belongs to the user.
 | Sign AI involvement in everything published: commits, descriptions, comments | One rule for every kind of text |
 | Keep timeouts and waits as short as is sufficient; long work goes to the background | The user waits for every command |
 | Do not comment on how full the context is and do not advise compaction | The user watches this themselves |
-| Do not shorten notes only because of a size warning | Contradictions in notes do more harm than their length |
-| Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past 200 lines or 25 KB is dropped on load, while the warning comes long before that |
+| Do not shorten notes only because of a size warning; start to worry about size at about 400,000 characters (change the number to suit yourself) | Contradictions in notes do more harm than their length. The threshold is a middle ground between two limits of the agent itself, and both are for information. Claude Code, for example, already warns at 150,000 characters per file, but skips a file entirely only when it is over 4 MiB. The first is too strict, the second too lenient: a file that size would take up the whole context |
+| Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past the limit (200 lines or 25 KB in Claude Code) is dropped on load, while the warning comes long before that |
+| Give commands that the user will type in themselves as a single line; put anything longer into a script file and give the line that runs it | A terminal may not run several pasted lines as one whole |
 | Programs available on the command line may be used wherever their files are located | That is what they were made available for |
 
 ---

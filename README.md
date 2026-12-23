@@ -78,8 +78,9 @@ skill is kept.
 
 ### With other agents
 
-`REASON.md` is plain Markdown without anything specific to Claude Code apart from the notes on how to use
-it. It can be placed wherever your agent reads its instructions. This has not been tried.
+`REASON.md` is plain Markdown and can be placed wherever your agent reads its instructions. Claude Code is
+the reference example in it: the notes on how to use the file and the limits in section 7 are given for it.
+Another agent should put in its own. This has not been tried.
 
 ## Making it yours
 
@@ -99,7 +100,7 @@ it. It can be placed wherever your agent reads its instructions. This has not be
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 30,000 characters and is loaded in every session. That is longer
+- **The file takes up context.** It is about 31,000 characters and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`.
 
 ## How it was made
