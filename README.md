@@ -41,10 +41,21 @@ from the user's wishes, so instead of cases they come with simpler logical reaso
 |---|---|
 | [`REASON.md`](REASON.md) | The rules in English |
 | [`REASON-RU.md`](REASON-RU.md) | The same rules in Russian, the original. User quotes are verbatim only there |
+| [`REASON-OPTIMIZED.md`](REASON-OPTIMIZED.md) | The rules alone, in English |
+| [`REASON-OPTIMIZED-RU.md`](REASON-OPTIMIZED-RU.md) | The rules alone, in Russian |
+
+### Reason without reason
+
+`REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 53 rules and 9 settings
+under the same names, but no cases and no explanations, and is a third of the size: about 11,000 characters
+and 166 lines instead of 33,000 and 568. The price is that the agent sees what to do but not why, so it is harder
+for it to judge whether a rule fits. The file links to the full version, where the case can be found by the
+rule's name.
 
 ## Installation
 
-The instructions are for Claude Code. Use one language version, not both.
+The instructions are for Claude Code. Use one file: one language, full or optimized. For the optimized version
+take `REASON-OPTIMIZED.md` wherever `REASON.md` is mentioned below as the file to save or paste.
 
 ### As global instructions (the main way)
 
@@ -102,7 +113,8 @@ Another agent should put in its own. This has not been tried.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
 - **The file takes up context.** It is about 33,000 characters and is loaded in every session. That is longer
-  than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`.
+  than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
+  `REASON-OPTIMIZED.md`.
 
 ## How it was made
 
