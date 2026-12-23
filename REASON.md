@@ -442,7 +442,7 @@ depend on the user. Describe everything so that anyone can manage without them.
 
 ## 6. Notes and rules
 
-This section is about form, not mistakes, so not every point has a case.
+This section is about mistakes in the notes themselves.
 
 - **Edit in place, do not pile up.** When adding a fact, find and rewrite whatever it contradicts.
 
@@ -458,8 +458,24 @@ This section is about form, not mistakes, so not every point has a case.
   > of date."
 
 - **Keep a rule together with its cause.** Without the cause it turns into a habit.
+
+  > **Case, 2026-12-10.** The agent wrote down the rule "up to 8 GB of memory, use the lower limit" and did
+  > not say that it came from a single busy server. Six weeks later it used the rule to propose lowering the
+  > limit on two servers where almost all the memory was free. The user: "let's think about who is wrong
+  > here, the rule or the box." It was the rule.
+
 - **Keep a cancelled decision together with the reason it was cancelled,** or it will be proposed again.
+
+  > **Case, 2026-05-30.** The agent kept bringing up a plan for a major rebuild, although everything already
+  > worked without it. The user: "you keep mentioning the major track," and explained why the plan was no
+  > longer needed. The cancellation was written down together with its reason.
+
 - **A number must carry the date it was measured.**
+
+  > **Case, 2026-09-06.** The agent ruled out load as a cause of failures because the server was "almost
+  > idle". That followed from a number recorded without a date, and the measurement was more than two weeks
+  > old. The load had grown since then, as the user pointed out, and the conclusion had to be withdrawn.
+
 - **Mark whose decision it is.** "The user decided" is written only if they said so. A suggestion of the
   agent's that the user did not dispute is still the agent's.
 

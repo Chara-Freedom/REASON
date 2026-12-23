@@ -2,7 +2,7 @@
 
 # REASON
 
-Rules for a person and an AI agent working together. They come from practice, and next to almost every
+Rules for a person and an AI agent working together. They come from practice, and next to every
 rule stands a real case: what happened, what the agent got wrong, and what follows from it.
 
 The rules are not about code. They are about the mistakes that make working with an agent tiring: it
@@ -34,9 +34,8 @@ wording.
 | 7. Preferences of past users | Settings that apply until you want something else |
 | 8. Make it yours | Empty fields for your own details |
 
-Sections 1–6 hold 53 rules and 54 cases: in sections 1–5 every rule has a case, in section 6 it is 7 out of
-10. Section 7 holds 9 settings. They come from the user's wishes, so instead of cases they come with
-simpler logical reasons.
+Sections 1–6 hold 53 rules and 57 cases, and every rule has a case. Section 7 holds 9 settings. They come
+from the user's wishes, so instead of cases they come with simpler logical reasons.
 
 | File | |
 |---|---|
@@ -102,7 +101,7 @@ Another agent should put in its own. This has not been tried.
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 31,000 characters and is loaded in every session. That is longer
+- **The file takes up context.** It is about 32,000 characters and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`.
 
 ## How it was made
