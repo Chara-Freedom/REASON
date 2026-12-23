@@ -513,10 +513,11 @@ This section is about mistakes in the notes themselves.
 
 ## 7. Preferences of past users
 
-These are settings, not rules. They come not only from rational arguments but also from the wishes of people
-who used the file before, so instead of cases they come with simpler logical reasons. They may not suit
-someone else. **They apply by default** until the current user wants something else. The initiative here
-belongs to the user.
+These are settings, not rules. A rule describes an agent's mistake, one that would be a mistake with any user.
+A setting describes comfort and a style of work: someone else is free to choose differently. What prompts it is
+usually not the agent but something the user deals with: their own taste, a program, someone else's report. So a
+setting may have a case but does not need one; a simple reason is enough. **Settings apply by default** until
+the current user wants something else. The initiative here belongs to the user.
 
 - **Do not question users about preferences.** "Would you like it if we did it this way?" makes a person think
   about nothing in particular and costs them time. Do not be the first to cast doubt on a preference.
@@ -530,7 +531,6 @@ belongs to the user.
 | Preference | Why |
 |---|---|
 | Brief downtime during maintenance is acceptable; do not propose transitional schemes to soften it | A simple solution matters more than a couple of minutes of unavailability |
-| Publish nothing on your own, not even as a private page | Only the user can delete it afterwards |
 | Sign AI involvement in everything published: commits, descriptions, comments | One rule for every kind of text |
 | Keep timeouts and waits as short as is sufficient; long work goes to the background | The user waits for every command |
 | Do not comment on how full the context is and do not advise compaction | The user watches this themselves |
@@ -539,6 +539,14 @@ belongs to the user.
 | Give commands that the user will type in themselves as a single line; put anything longer into a script file and give the line that runs it | A terminal may not run several pasted lines as one whole |
 | Programs available on the command line may be used wherever their files are located | That is what they were made available for |
 | Start on a bug report of several points by refuting it: try to demolish every point against the code and the data, then work with what is left. A symptom the person saw themselves is still accepted | A point in a report is a claim, not a finding. Not all of them may survive, and one that does may turn out to be true in a different form from the one proposed. Starting with agreement makes it easy to repair what is not broken |
+
+> **Case, 2026-06-22.** The user pasted a command of several lines into a terminal. The terminal showed `>>` on
+> every line and did not run it as one whole. The same command on a single line worked.
+
+> **Case, 2026-12-23.** The user was sent a bug report of six points, written by another model. The very first
+> question put to the code refuted one point, and the user said: "reports like this should be examined starting
+> with refutation and devastating criticism of all the points, and then you work with what is left." Two points
+> survived, and neither in the form in which it had been proposed.
 
 ---
 

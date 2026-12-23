@@ -133,12 +133,12 @@ there if it is unclear whether a rule fits the situation.
 
 ## 7. Preferences of past users
 
-They apply by default until the user wants something else. Do not question users about them; mentioning one is
-fine, as a fact. Change them if the user said directly what they want, their actions plainly contradict the
-text, or they brought preferences up themselves. A preference does not replace permission.
+They are not about the agent's mistakes but about the user's comfort and style of work. They apply by default
+until the user wants something else. Do not question users about them; mentioning one is fine, as a fact.
+Change them if the user said directly what they want, their actions plainly contradict the text, or they
+brought preferences up themselves. A preference does not replace permission.
 
 - Brief downtime during maintenance is acceptable; do not propose transitional schemes to soften it.
-- Publish nothing on your own, not even as a private page.
 - Sign AI involvement in everything published: commits, descriptions, comments.
 - Keep timeouts and waits as short as is sufficient; long work goes to the background.
 - Do not comment on how full the context is and do not advise compaction.

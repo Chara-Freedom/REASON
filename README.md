@@ -31,11 +31,12 @@ wording.
 | 4. Conversation | How to write so that the answer cannot be misread |
 | 5. What goes outside | Publishing, secrets, other people's work |
 | 6. Notes and rules | How to keep notes that do not contradict each other |
-| 7. Preferences of past users | Settings that apply until you want something else |
+| 7. Preferences of past users | Comfort and style of work: settings that apply until you want something else |
 | 8. Make it yours | Empty fields for your own details |
 
-Sections 1–6 hold 53 rules and 57 cases, and every rule has a case. Section 7 holds 10 settings. They come
-from the user's wishes, so instead of cases they come with simpler logical reasons.
+Sections 1–6 hold 53 rules and 57 cases, and every rule has a case. Section 7 holds 9 settings. They are
+not about the agent's mistakes but about the user's comfort and style of work, so each comes with a simple
+reason, and a case is optional: two of them have one.
 
 | File | |
 |---|---|
@@ -46,13 +47,13 @@ from the user's wishes, so instead of cases they come with simpler logical reaso
 
 ### Reason without reason
 
-`REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 53 rules and 10 settings
+`REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 53 rules and 9 settings
 under the same names, but no cases and no explanations, and is a third of the size:
 
 | | Full | Optimized |
 |---|---|---|
-| English | 10,400 tokens, 569 lines | 3,500 tokens, 168 lines |
-| Russian | 12,800 tokens, 566 lines | 4,300 tokens, 165 lines |
+| English | 10,600 tokens, 577 lines | 3,500 tokens, 168 lines |
+| Russian | 13,100 tokens, 574 lines | 4,300 tokens, 165 lines |
 
 The tokens were measured on 2026-12-23 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.
@@ -120,7 +121,7 @@ Another agent should put in its own. This has not been tried.
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 33,000 characters, or 10,400 tokens, and is loaded in every session. That is longer
+- **The file takes up context.** It is about 34,000 characters, or 10,600 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 
