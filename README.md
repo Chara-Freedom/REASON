@@ -47,10 +47,18 @@ from the user's wishes, so instead of cases they come with simpler logical reaso
 ### Reason without reason
 
 `REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 53 rules and 9 settings
-under the same names, but no cases and no explanations, and is a third of the size: about 11,000 characters
-and 166 lines instead of 33,000 and 568. The price is that the agent sees what to do but not why, so it is harder
-for it to judge whether a rule fits. The file links to the full version, where the case can be found by the
-rule's name.
+under the same names, but no cases and no explanations, and is a third of the size:
+
+| | Full | Optimized |
+|---|---|---|
+| English | 10,300 tokens, 568 lines | 3,500 tokens, 166 lines |
+| Russian | 12,600 tokens, 565 lines | 4,200 tokens, 163 lines |
+
+The tokens were measured on 2026-12-23 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
+another model may count differently. The same rules cost about a fifth more in Russian than in English.
+
+The price of the short version is that the agent sees what to do but not why, so it is harder for it to judge
+whether a rule fits. The file links to the full version, where the case can be found by the rule's name.
 
 ## Installation
 
@@ -112,7 +120,7 @@ Another agent should put in its own. This has not been tried.
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 33,000 characters and is loaded in every session. That is longer
+- **The file takes up context.** It is about 33,000 characters, or 10,300 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 
