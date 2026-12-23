@@ -58,6 +58,22 @@ under the same names, but no cases and no explanations, and is a third of the si
 The tokens were measured on 2026-12-23 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.
 
+The optimized version fits the sizes the documentation recommends in both languages, and the full version fits
+them in neither (checked on 2026-12-23):
+
+| Size in the documentation | Full (English / Russian) | Optimized (English / Russian) |
+|---|---|---|
+| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 582 / 579 | ✅ 168 / 165 |
+| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 10,800 / 13,300 | ✅ 3,600 / 4,300 |
+
+- **`CLAUDE.md`.** According to the documentation, a file over 200 lines takes up more context, and the agent
+  follows it less closely.
+- **Skill.** After the conversation is compacted, Claude Code keeps the
+  [first 5,000 tokens](https://code.claude.com/docs/en/skills) of a skill. The optimized version fits in them
+  whole; only the beginning of the full version is left.
+
+These are the sizes of the files themselves: whatever you add comes on top.
+
 The price of the short version is that the agent sees what to do but not why, so it is harder for it to judge
 whether a rule fits. The file links to the full version, where the case can be found by the rule's name.
 
@@ -94,8 +110,8 @@ description: Rules for working with a user, each with a real case. Use to examin
 ---
 ```
 
-Invoke it with `/reason`. After the conversation is compacted, invoke it again: only the beginning of a
-skill is kept.
+Invoke it with `/reason`. After the conversation is compacted, invoke the full version again: only the first
+5,000 tokens of a skill are kept. The optimized version fits in them whole.
 
 ### With other agents
 
