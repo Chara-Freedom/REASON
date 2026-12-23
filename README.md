@@ -52,8 +52,8 @@ under the same names, but no cases and no explanations, and is a third of the si
 
 | | Full | Optimized |
 |---|---|---|
-| English | 10,800 tokens, 582 lines | 3,500 tokens, 168 lines |
-| Russian | 13,200 tokens, 579 lines | 4,300 tokens, 165 lines |
+| English | 10,800 tokens, 582 lines | 3,600 tokens, 168 lines |
+| Russian | 13,300 tokens, 579 lines | 4,300 tokens, 165 lines |
 
 The tokens were measured on 2026-12-23 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.

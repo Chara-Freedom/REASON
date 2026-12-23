@@ -147,8 +147,8 @@ brought preferences up themselves. A preference does not replace permission.
   to compact and merge notes on one topic; delete only as a last resort.
 - Give commands the user will type in themselves as a single line; put anything longer into a script file.
 - Programs available on the command line may be used wherever their files are located.
-- Start on a bug report of several points by refuting every point against the code and the data, then work with
-  what is left. A symptom the person saw themselves is still accepted.
+- Start on a bug report by refuting every point against the code and the data, then work with what is left.
+  A symptom the person saw themselves is still accepted.
 
 ## 8. Make it yours
 
