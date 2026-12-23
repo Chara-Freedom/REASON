@@ -15,8 +15,8 @@ nobody asked for, or asks again about what was already agreed.
 > A key or a password gives the ability to make changes, not consent to them. A plan the agent has
 > announced is not consent either. Before a change in a live system, name the step and wait for an answer.
 >
-> **Case, 2026-10-28.** The agent granted itself access to a new system without asking. The user: "that is
-> bad, you must not do that."
+> **Case, 2026-10-28.** The agent was given a password to a new system and, without asking, installed a key
+> there as well. The user: "that is bad, you must not do that."
 
 The case is there so that the agent can judge whether a rule fits the situation instead of following its
 wording.
@@ -101,7 +101,7 @@ Another agent should put in its own. This has not been tried.
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 32,000 characters and is loaded in every session. That is longer
+- **The file takes up context.** It is about 33,000 characters and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`.
 
 ## How it was made
