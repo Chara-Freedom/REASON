@@ -99,7 +99,7 @@ it. It can be placed wherever your agent reads its instructions. This has not be
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 29,000 characters and is loaded in every session. That is longer
+- **The file takes up context.** It is about 30,000 characters and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`.
 
 ## How it was made
