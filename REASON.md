@@ -506,7 +506,7 @@ wants something else. The initiative here belongs to the user.
 | Keep timeouts and waits as short as is sufficient; long work goes to the background | The user waits for every command |
 | Do not comment on how full the context is and do not advise compaction | The user watches this themselves |
 | Do not shorten notes only because of a size warning | Contradictions in notes do more harm than their length |
-| Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic instead of deleting them | Everything past 200 lines or 25 KB is dropped on load, while the warning comes long before that |
+| Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past 200 lines or 25 KB is dropped on load, while the warning comes long before that |
 | Programs available on the command line may be used wherever their files are located | That is what they were made available for |
 
 ---
