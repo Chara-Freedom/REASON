@@ -1,0 +1,115 @@
+[РУССКОЕ ЧИТАЙМЕНЯ](README-RU.md)
+
+# REASON
+
+Rules for a person and an AI agent working together. They come from practice, and next to almost every
+rule stands a real case: what happened, what the agent got wrong, and what follows from it.
+
+The rules are not about code. They are about the mistakes that make working with an agent tiring: it
+states a guess as a fact, takes access for permission, asks two questions at once, does "a little extra"
+nobody asked for, or asks again about what was already agreed.
+
+## What a rule looks like
+
+> ### Access is not permission
+> A key or a password gives the ability to make changes, not consent to them. A plan the agent has
+> announced is not consent either. Before a change in a live system, name the step and wait for an answer.
+>
+> **Case, 2026-10-28.** The agent granted itself access to a new system without asking. The user: "that is
+> bad, you must not do that."
+
+The case is there so that the agent can judge whether a rule fits the situation instead of following its
+wording.
+
+## What is inside
+
+| Section | About |
+|---|---|
+| 1. Facts | How not to take a guess for a finding |
+| 2. Boundaries | What not to do without asking, and when asking is unnecessary |
+| 3. From the particular to the general | How to fix a cause, not a single occurrence |
+| 4. Conversation | How to write so that the answer cannot be misread |
+| 5. What goes outside | Publishing, secrets, other people's work |
+| 6. Notes and rules | How to keep notes that do not contradict each other |
+| 7. Preferences of past users | Defaults that apply until you want something else |
+| 8. Make it yours | Empty fields for your own details |
+
+Sections 1–5 hold 43 rules, each with at least one case; the whole file has 54 cases.
+
+| File | |
+|---|---|
+| [`REASON.md`](REASON.md) | The rules in English |
+| [`REASON-RU.md`](REASON-RU.md) | The same rules in Russian, the original. User quotes are verbatim only there |
+
+## Installation
+
+The instructions are for Claude Code. Use one language version, not both.
+
+### As global instructions (the main way)
+
+1. Save `REASON.md` as `~/.claude/REASON.md`. On Windows this is `C:\Users\<name>\.claude\REASON.md`.
+2. Add this line to `~/.claude/CLAUDE.md`. If the file does not exist, create it:
+
+   ```
+   @~/.claude/REASON.md
+   ```
+
+Your own `CLAUDE.md` stays as it is. The rules load in full at the start of every new session, in every
+project. To check, run `/context` in a new session: the file should be listed under Memory files. To
+remove the rules, delete the line.
+
+### As a skill
+
+A skill loads only when it is invoked, so it does not prevent mistakes. It is useful for examining one:
+finding the rule that fits and adding the case.
+
+Create `~/.claude/skills/reason/SKILL.md`, put this at the very top and paste the contents of `REASON.md`
+below it:
+
+```
+---
+name: reason
+description: Rules for working with a user, each with a real case. Use to examine a mistake the agent made, find the rule it broke, or add a new case.
+---
+```
+
+Invoke it with `/reason`. After the conversation is compacted, invoke it again: only the beginning of a
+skill is kept.
+
+### With other agents
+
+`REASON.md` is plain Markdown without anything specific to Claude Code apart from the notes on how to use
+it. It can be placed wherever your agent reads its instructions. This has not been tried.
+
+## Making it yours
+
+- **Preferences.** Section 7 applies by default. Edit it, or just tell the agent what you want instead. The
+  agent is asked not to question you about preferences.
+- **Your details.** The agent may fill in section 8 from what you say about yourself. Clear that section
+  before giving your copy to anyone.
+- **New cases.** When something goes wrong, look for a rule that already explains it and add the case there.
+  Add a new rule only if there is none. Cases must be real.
+- **Updating.** A new version of the file overwrites your changes, so carry sections 7 and 8 over.
+
+## Limitations
+
+- **The cases come from one person's work** with Claude Code, from May to December 2026, mostly server
+  administration and development. In other work some rules may matter less, and others may be missing.
+- **The effect has not been measured.** Most of the rules were in daily use as part of a larger private file. This
+  separate version has not yet been compared with working without it.
+- **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
+  restrict its permissions as well.
+- **The file takes up context.** It is about 29,000 characters and is loaded in every session. That is longer
+  than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`.
+
+## How it was made
+
+The user pointed out the mistakes, and Claude wrote them down, first as private notes and then as this file.
+The user edited the rules and decided what belongs here. Names, addresses and project details have been
+removed; the events and their dates are real.
+
+## License
+
+[MPL 2.0](LICENSE). If you change the rules and pass them on, that file stays open under the same license.
+Your own `CLAUDE.md`, where only the import line is added, is not affected. For yourself, change anything you
+like.
