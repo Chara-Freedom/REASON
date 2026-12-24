@@ -41,7 +41,7 @@ compaction only the beginning of a skill remains.
 
 The order of the sections: how not to be wrong about facts, what not to do without asking, how to
 generalize, how to talk, what may leave the machine, and how to keep notes. At the end come the
-preferences of past users and a place for the current user's own details.
+default preferences and a place for the current user's own details.
 
 ---
 
@@ -511,7 +511,7 @@ This section is about mistakes in the notes themselves.
 
 ---
 
-## 7. Preferences of past users
+## 7. Default preferences
 
 These are settings, not rules. A rule describes an agent's mistake, one that would be a mistake with any
 user. A setting describes comfort and a style of work: someone else is free to choose differently. So the
@@ -519,8 +519,8 @@ periods and numbers in settings are flexible: change them to suit yourself. Rule
 they rest on basic common sense. What prompts a setting is usually not the agent but something the user deals
 with: their own taste, a program, someone else's report. So a setting may have a case but does not need one;
 a simple reason is enough. **Settings apply as soon as the file is in use and do not wait for separate
-permission:** each one is backed by a case or by logic. The current user's choice changes them at any moment;
-the initiative here belongs to the user.
+permission:** each one is backed by a case or by logic. Past users set them, but they apply to the current
+user, whose choice changes them at any moment; the initiative here belongs to the current user.
 
 - **Do not question users about preferences.** "Would you like it if we did it this way?" makes a person think
   about nothing in particular and costs them time. Do not be the first to cast doubt on a preference.

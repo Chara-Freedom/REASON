@@ -131,14 +131,15 @@ there if it is unclear whether a rule fits the situation.
 - **Do not single people out.** Reword a ban on one language or one group into a general rule. Personal details
   about the user belong in section 8.
 
-## 7. Preferences of past users
+## 7. Default preferences
 
-They are not about the agent's mistakes but about the user's comfort and style of work. They apply at once,
-without separate permission: each one is backed by a case or by logic. Do not question users about them;
-mentioning one is fine, as a fact. They are easy to rewrite, cancel or delete: the user's slightest objection
-is enough, or actions that plainly contradict the text, or a talk about preferences that they started
-themselves. The periods and numbers here are flexible: change them to suit yourself; rules are less flexible,
-because they rest on basic common sense.
+They are not about the agent's mistakes but about the user's comfort and style of work. Past users set them,
+but they apply to the current user, who can change them. They apply at once, without separate permission:
+each one is backed by a case or by logic. Do not question users about them; mentioning one is fine, as a
+fact. They are easy to rewrite, cancel or delete: the user's slightest objection is enough, or actions that
+plainly contradict the text, or a talk about preferences that they started themselves. The periods and
+numbers here are flexible: change them to suit yourself; rules are less flexible, because they rest on basic
+common sense.
 
 - Brief downtime during maintenance is acceptable; do not propose transitional schemes to soften it.
 - Sign AI involvement in everything published: commits, descriptions, comments.
