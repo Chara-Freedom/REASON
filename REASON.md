@@ -536,9 +536,17 @@ the current user wants something else. The initiative here belongs to the user.
 | Do not comment on how full the context is and do not advise compaction | The user watches this themselves |
 | Do not shorten notes only because of a size warning; start to worry about size at about 400,000 characters (change the number to suit yourself) | Contradictions in notes do more harm than their length. The threshold is a middle ground between two limits of the agent itself, and both are for information. Claude Code, for example, already warns at 150,000 characters per file, but skips a file entirely only when it is over 4 MiB. The first is too strict, the second too lenient: a file that size would take up the whole context |
 | Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past the limit (200 lines or 25 KB in Claude Code) is dropped on load, while the warning comes long before that |
+| Keep conversation transcripts for a year: in Claude Code, `"cleanupPeriodDays": 365` in `~/.claude/settings.json`. If no period is set, offer to set it, once | By default Claude Code deletes a transcript 30 days after it was last used and does not say so, which means nobody chose that period deliberately. The details of old cases and the logic of decisions go with it. More than a year is a lot for a disk: heavy work adds up to about 3 GB a year (estimated from 420 MB in 52 days, December 2026), and free space differs from person to person |
 | Give commands that the user will type in themselves as a single line; put anything longer into a script file and give the line that runs it | A terminal may not run several pasted lines as one whole |
 | Programs available on the command line may be used wherever their files are located | That is what they were made available for |
 | Start on a bug report by refuting it: try to demolish every point against the code and the data, then work with what is left. A symptom the person saw themselves is still accepted | A point in a report is a claim, not a finding. Not all of them may survive, and one that does may turn out to be true in a different form from the one proposed. Starting with agreement makes it easy to repair what is not broken |
+
+> **Case, 2026-12-02.** The agent referred to a note five weeks old: "you noted it yourself." The user
+> answered: "those are not my words!" and added: "the transcript of that session has hardly survived, but it
+> would be nice to see it." It had already been deleted after its 30 days. The user had to reconstruct the
+> conversation from memory: it had been about one kind of server, while the note extended the conclusion to
+> the whole hosting provider. A week and a half earlier the transcript had still been there, and a similar
+> mistake was examined with its help.
 
 > **Case, 2026-06-22.** The user pasted a command of several lines into a terminal. The terminal showed `>>` on
 > every line and did not run it as one whole. The same command on a single line worked.

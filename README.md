@@ -34,9 +34,9 @@ wording.
 | 7. Preferences of past users | Comfort and style of work: settings that apply until you want something else |
 | 8. Make it yours | Empty fields for your own details |
 
-Sections 1–6 hold 53 rules and 57 cases, and every rule has a case. Section 7 holds 9 settings. They are
+Sections 1–6 hold 53 rules and 57 cases, and every rule has a case. Section 7 holds 10 settings. They are
 not about the agent's mistakes but about the user's comfort and style of work, so each comes with a simple
-reason, and a case is optional: two of them have cases.
+reason, and a case is optional: three of them have cases.
 
 | File | |
 |---|---|
@@ -47,15 +47,15 @@ reason, and a case is optional: two of them have cases.
 
 ### Reason without reason
 
-`REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 53 rules and 9 settings
+`REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 53 rules and 10 settings
 under the same names, but no cases and no explanations, and is a third of the size:
 
 | | Full | Optimized |
 |---|---|---|
-| English | 10,800 tokens, 583 lines | 3,600 tokens, 169 lines |
-| Russian | 13,300 tokens, 580 lines | 4,400 tokens, 166 lines |
+| English | 11,200 tokens, 591 lines | 3,700 tokens, 171 lines |
+| Russian | 13,700 tokens, 587 lines | 4,400 tokens, 168 lines |
 
-The tokens were measured on 2026-12-23 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
+The tokens were measured on 2026-12-24 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.
 
 The optimized version fits the sizes the documentation recommends in both languages, and the full version fits
@@ -63,8 +63,8 @@ them in neither (checked on 2026-12-23):
 
 | Size in the documentation | Full (English / Russian) | Optimized (English / Russian) |
 |---|---|---|
-| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 583 / 580 | ✅ 169 / 166 |
-| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 10,800 / 13,300 | ✅ 3,600 / 4,400 |
+| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 591 / 587 | ✅ 171 / 168 |
+| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 11,200 / 13,700 | ✅ 3,700 / 4,400 |
 
 - **`CLAUDE.md`.** According to the documentation, a file over 200 lines takes up more context, and the agent
   follows it less closely.
@@ -113,11 +113,27 @@ description: Rules for working with a user, each with a real case. Use to examin
 Invoke it with `/reason`. After the conversation is compacted, invoke the full version again: only the first
 5,000 tokens of a skill are kept. The optimized version fits in them whole.
 
+### How long transcripts are kept (optional)
+
+By default Claude Code deletes transcripts that have not been used for 30 days and does not say so. Section 7
+suggests keeping them for a year, but the text in the file does not switch anything by itself. The setting
+lives in `~/.claude/settings.json`; if the file does not exist, create it:
+
+```json
+{
+  "cleanupPeriodDays": 365
+}
+```
+
+If the file already exists, add only this setting to it. Any period from one day up will do; transcripts that
+are already deleted do not come back. More in the
+[documentation](https://code.claude.com/docs/en/settings-reference#cleanupperioddays).
+
 ### With other agents
 
 `REASON.md` is plain Markdown and can be placed wherever your agent reads its instructions. Claude Code is
-the reference example in it: the notes on how to use the file and the limits in section 7 are given for it.
-Another agent should put in its own. This has not been tried.
+the reference example in it: the notes on how to use the file, and the limits and the transcript period in
+section 7, are given for it. Another agent should put in its own. This has not been tried.
 
 ## Making it yours
 
@@ -137,7 +153,7 @@ Another agent should put in its own. This has not been tried.
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 34,600 characters, or 10,800 tokens, and is loaded in every session. That is longer
+- **The file takes up context.** It is about 35,700 characters, or 11,200 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 
