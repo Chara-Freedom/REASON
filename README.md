@@ -52,8 +52,8 @@ under the same names, but no cases and no explanations, and is a third of the si
 
 | | Full | Optimized |
 |---|---|---|
-| English | 11,200 tokens, 591 lines | 3,700 tokens, 171 lines |
-| Russian | 13,700 tokens, 587 lines | 4,400 tokens, 168 lines |
+| English | 11,400 tokens, 593 lines | 3,800 tokens, 174 lines |
+| Russian | 13,900 tokens, 589 lines | 4,500 tokens, 169 lines |
 
 The tokens were measured on 2026-12-24 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.
@@ -63,8 +63,8 @@ them in neither (checked on 2026-12-23):
 
 | Size in the documentation | Full (English / Russian) | Optimized (English / Russian) |
 |---|---|---|
-| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 591 / 587 | ✅ 171 / 168 |
-| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 11,200 / 13,700 | ✅ 3,700 / 4,400 |
+| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 593 / 589 | ✅ 174 / 169 |
+| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 11,400 / 13,900 | ✅ 3,800 / 4,500 |
 
 - **`CLAUDE.md`.** According to the documentation, a file over 200 lines takes up more context, and the agent
   follows it less closely.
@@ -113,11 +113,11 @@ description: Rules for working with a user, each with a real case. Use to examin
 Invoke it with `/reason`. After the conversation is compacted, invoke the full version again: only the first
 5,000 tokens of a skill are kept. The optimized version fits in them whole.
 
-### How long transcripts are kept (optional)
+### How long transcripts are kept
 
 By default Claude Code deletes transcripts that have not been used for 30 days and does not say so. Section 7
-suggests keeping them for a year, but the text in the file does not switch anything by itself. The setting
-lives in `~/.claude/settings.json`; if the file does not exist, create it:
+tells the agent to keep them for a year: if no period is set in `~/.claude/settings.json`, the agent adds this
+setting there itself and says so. In some permission modes Claude Code asks you first.
 
 ```json
 {
@@ -125,8 +125,8 @@ lives in `~/.claude/settings.json`; if the file does not exist, create it:
 }
 ```
 
-If the file already exists, add only this setting to it. Any period from one day up will do; transcripts that
-are already deleted do not come back. More in the
+If you want a different period, set it yourself, anything from one day up: the agent leaves a period that is
+already set as it is. Transcripts deleted earlier do not come back. More in the
 [documentation](https://code.claude.com/docs/en/settings-reference#cleanupperioddays).
 
 ### With other agents
@@ -153,7 +153,7 @@ section 7, are given for it. Another agent should put in its own. This has not b
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 35,700 characters, or 11,200 tokens, and is loaded in every session. That is longer
+- **The file takes up context.** It is about 36,300 characters, or 11,400 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 

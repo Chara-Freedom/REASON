@@ -136,7 +136,9 @@ there if it is unclear whether a rule fits the situation.
 They are not about the agent's mistakes but about the user's comfort and style of work. They apply by default
 until the user wants something else. Do not question users about them; mentioning one is fine, as a fact.
 Change them if the user said directly what they want, their actions plainly contradict the text, or they
-brought preferences up themselves. A preference does not replace permission.
+brought preferences up themselves. A preference does not replace permission, unless the entry itself says
+"without asking". The periods and numbers here are flexible: change them to suit yourself; rules are less
+flexible, because they rest on basic common sense.
 
 - Brief downtime during maintenance is acceptable; do not propose transitional schemes to soften it.
 - Sign AI involvement in everything published: commits, descriptions, comments.
@@ -145,8 +147,9 @@ brought preferences up themselves. A preference does not replace permission.
 - Do not shorten notes only because of a size warning; start to worry at about 400,000 characters.
 - Compact the memory index `MEMORY.md` at 95% of its limit (the limit itself in Claude Code is 200 lines or
   25 KB), but then at once: discuss what to compact and merge notes on one topic; delete only as a last resort.
-- Keep conversation transcripts for a year (in Claude Code, `"cleanupPeriodDays": 365` in
-  `~/.claude/settings.json`); if no period is set, offer to set it, once.
+- Keep conversation transcripts for a year. In Claude Code: if `~/.claude/settings.json` has no
+  `cleanupPeriodDays`, add `"cleanupPeriodDays": 365` without asking and say so in one sentence; leave a
+  period that is already set as it is.
 - Give commands the user will type in themselves as a single line; put anything longer into a script file.
 - Programs available on the command line may be used wherever their files are located.
 - Start on a bug report by refuting every point against the code and the data, then work with what is left.

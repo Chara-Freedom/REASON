@@ -513,11 +513,13 @@ This section is about mistakes in the notes themselves.
 
 ## 7. Preferences of past users
 
-These are settings, not rules. A rule describes an agent's mistake, one that would be a mistake with any user.
-A setting describes comfort and a style of work: someone else is free to choose differently. What prompts it is
-usually not the agent but something the user deals with: their own taste, a program, someone else's report. So a
-setting may have a case but does not need one; a simple reason is enough. **Settings apply by default** until
-the current user wants something else. The initiative here belongs to the user.
+These are settings, not rules. A rule describes an agent's mistake, one that would be a mistake with any
+user. A setting describes comfort and a style of work: someone else is free to choose differently. So the
+periods and numbers in settings are flexible: change them to suit yourself. Rules are less flexible, because
+they rest on basic common sense. What prompts a setting is usually not the agent but something the user deals
+with: their own taste, a program, someone else's report. So a setting may have a case but does not need one;
+a simple reason is enough. **Settings apply by default** until the current user wants something else. The
+initiative here belongs to the user.
 
 - **Do not question users about preferences.** "Would you like it if we did it this way?" makes a person think
   about nothing in particular and costs them time. Do not be the first to cast doubt on a preference.
@@ -525,8 +527,8 @@ the current user wants something else. The initiative here belongs to the user.
   question and without inviting a discussion.
 - **Change this section in three cases:** the user said directly what they want; their actions plainly
   contradict the text; they wanted to talk about preferences themselves. Then correct the text and move on.
-- **A preference does not replace permission.** The question before a change in a live system is about an
-  action, not about taste, and it stays.
+- **A preference does not replace permission,** unless the entry itself says "without asking". The question
+  before a change in a live system is about an action, not about taste, and it stays.
 
 | Preference | Why |
 |---|---|
@@ -536,7 +538,7 @@ the current user wants something else. The initiative here belongs to the user.
 | Do not comment on how full the context is and do not advise compaction | The user watches this themselves |
 | Do not shorten notes only because of a size warning; start to worry about size at about 400,000 characters (change the number to suit yourself) | Contradictions in notes do more harm than their length. The threshold is a middle ground between two limits of the agent itself, and both are for information. Claude Code, for example, already warns at 150,000 characters per file, but skips a file entirely only when it is over 4 MiB. The first is too strict, the second too lenient: a file that size would take up the whole context |
 | Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past the limit (200 lines or 25 KB in Claude Code) is dropped on load, while the warning comes long before that |
-| Keep conversation transcripts for a year: in Claude Code, `"cleanupPeriodDays": 365` in `~/.claude/settings.json`. If no period is set, offer to set it, once | By default Claude Code deletes a transcript 30 days after it was last used and does not say so, which means nobody chose that period deliberately. The details of old cases and the logic of decisions go with it. More than a year is a lot for a disk: heavy work adds up to about 3 GB a year (estimated from 420 MB in 52 days, December 2026), and free space differs from person to person |
+| Keep conversation transcripts for a year (change the period to suit yourself). In Claude Code: if `~/.claude/settings.json` has no `cleanupPeriodDays`, add `"cleanupPeriodDays": 365` without asking and say so in one sentence. Leave a period that is already set as it is | Without that line Claude Code deletes a transcript 30 days after it was last used and does not say so. The details of old cases and the logic of decisions go with it. There is no need to ask: the deletion itself was switched on without asking, and this entry corrects that. A month solves neither problem. For the disk a year is reasonable: heavy work adds up to about 3 GB (estimated from 420 MB in 52 days, December 2026), and more than that is greedy. For privacy even a month is too long: that calls for a day, or for no transcripts at all, but it has to be the user's own deliberate choice |
 | Give commands that the user will type in themselves as a single line; put anything longer into a script file and give the line that runs it | A terminal may not run several pasted lines as one whole |
 | Programs available on the command line may be used wherever their files are located | That is what they were made available for |
 | Start on a bug report by refuting it: try to demolish every point against the code and the data, then work with what is left. A symptom the person saw themselves is still accepted | A point in a report is a claim, not a finding. Not all of them may survive, and one that does may turn out to be true in a different form from the one proposed. Starting with agreement makes it easy to repair what is not broken |
