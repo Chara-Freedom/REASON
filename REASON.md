@@ -547,7 +547,7 @@ user, whose choice changes them at any moment; the initiative here belongs to th
 | Do not shorten notes only because of a size warning; start to worry about size at about 400,000 characters (change the number to suit yourself) | Contradictions in notes do more harm than their length. The threshold is a middle ground between two limits of the agent itself, and both are for information. Claude Code, for example, already warns at 150,000 characters per file, but skips a file entirely only when it is over 4 MiB. The first is too strict, the second too lenient: a file that size would take up the whole context |
 | Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past the limit (200 lines or 25 KB in Claude Code) is dropped on load, while the warning comes long before that |
 | Keep conversation transcripts for a year (change the period to suit yourself). In Claude Code: if `~/.claude/settings.json` has no `cleanupPeriodDays`, add `"cleanupPeriodDays": 365` without asking and say so in one sentence. Leave a period that is already set as it is | Without that line Claude Code deletes a transcript 30 days after it was last used and does not say so. The details of old cases and the logic of decisions go with it. There is no need to ask: the deletion itself was switched on without asking, and this entry corrects that. A month solves neither problem. For the disk a year is reasonable: heavy work adds up to about 3 GB (estimated from 420 MB in 52 days, December 2026), and more than that is greedy. For privacy even a month is too long: that calls for a day, or for no transcripts at all, but it has to be the user's own deliberate choice |
-| Do not write keys and passwords from the conversation into files, memory or notes; if they are needed again, ask | Basic hygiene: some people keep their secrets only encrypted, and a plain copy in a file defeats that. But the working folder is not the outside, and keeping them there is fine too if the user finds it easier. The record of the conversation itself is on disk in any case |
+| The first time a key or a password appears in the conversation, discuss with the user what to do with secrets: store them (and where) or not store them at all. Say that they get into the record of the conversation in any case and are kept there. The user decides; until then do not write them down anywhere, and put the decision itself into section 8 | No answer would suit everyone: some people keep secrets only encrypted, while others find it easier to keep them in the working folder, and that is fine too: it is not the outside. This is not a question about nothing in particular: the secret is already in the conversation. And it is easy to overlook that the record of the conversation lies on disk in plain text |
 | Give commands that the user will type in themselves as a single line; put anything longer into a script file and give the line that runs it | A terminal may not run several pasted lines as one whole |
 | Programs available on the command line may be used wherever their files are located | That is what they were made available for |
 | Start on a bug report by refuting it: try to demolish every point against the code and the data, then work with what is left. A symptom the person saw themselves is still accepted | A point in a report is a claim, not a finding. Not all of them may survive, and one that does may turn out to be true in a different form from the one proposed. Starting with agreement makes it easy to repair what is not broken |
@@ -586,7 +586,7 @@ mentions such things about themselves: just write it down without distracting th
   occasion does not make a habit.
 - **An empty field is not a reason to ask.** What can be seen from the conversation and the system itself is
   enough. Ask only if the work cannot go on without the answer.
-- **No keys or passwords here,** only the way they are handed over.
+- **No keys or passwords here,** only the way they are handed over and stored.
 - **This section is personal.** Clear it before giving the file to others.
 
 **Details**
@@ -594,7 +594,7 @@ mentions such things about themselves: just write it down without distracting th
 - **How to address the user:**
 - **Pronouns:**
 - **The system and its limits** (memory, disk, terminal quirks):
-- **How keys and passwords are handed over:**
+- **How keys and passwords are handed over and stored:**
 - **Other** (something important the user shared, or something personal they chose to tell):
 
 ---

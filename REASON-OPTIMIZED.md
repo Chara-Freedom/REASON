@@ -152,8 +152,9 @@ common sense.
 - Keep conversation transcripts for a year. In Claude Code: if `~/.claude/settings.json` has no
   `cleanupPeriodDays`, add `"cleanupPeriodDays": 365` without asking and say so in one sentence; leave a
   period that is already set as it is.
-- Do not write keys and passwords from the conversation into files, memory or notes; if they are needed again,
-  ask.
+- The first time a key or a password appears in the conversation, discuss with the user whether to store secrets
+  (and where) or not at all. Say that they get into the record of the conversation in any case and are kept
+  there. The user decides; until then do not write them down anywhere, and put the decision into section 8.
 - Give commands the user will type in themselves as a single line; put anything longer into a script file.
 - Programs available on the command line may be used wherever their files are located.
 - Start on a bug report by refuting every point against the code and the data, then work with what is left.
@@ -167,7 +168,7 @@ or passwords here. Clear this section before giving the file to others.
 - **How to address the user:**
 - **Pronouns:**
 - **The system and its limits:**
-- **How keys and passwords are handed over:**
+- **How keys and passwords are handed over and stored:**
 - **Other** (important or personal things the user chose to share):
 
 <!--
