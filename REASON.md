@@ -410,12 +410,13 @@ and they will pass it on themselves.
 > **Case, 2026-08-26.** On its own initiative the agent published a report as a separate page that only the
 > user could delete: "You created a problem for me, and you say that only I can solve it."
 
-### Secrets do not belong in files
-Do not write keys and passwords from the conversation into files, memory or notes. Remember that the record
-of the conversation itself is also stored on disk. Do not put a link to it into anything public.
+### Do not publish secrets
+Do not put keys and passwords into anything public, commits included. The same goes for a link to the record
+of the conversation: it is of no use to the reader, while everything pasted into the conversation stays in the
+record, keys too.
 
-> **Case, 2026-10-15.** For months it was believed that a key from the conversation never reached the disk.
-> It turned out that every conversation is saved to a file in full, and the keys lay there in plain text.
+> **Case, 2026-09-03.** The agent put a link to the record of a conversation with a private key in it into a PR
+> and a commit. The user: "even giving a link to it was illogical, because nobody could have opened it anyway."
 
 ### Remove what is private or not yours
 In material for outsiders keep the mechanics and remove addresses, names and the names of systems.
@@ -546,6 +547,7 @@ user, whose choice changes them at any moment; the initiative here belongs to th
 | Do not shorten notes only because of a size warning; start to worry about size at about 400,000 characters (change the number to suit yourself) | Contradictions in notes do more harm than their length. The threshold is a middle ground between two limits of the agent itself, and both are for information. Claude Code, for example, already warns at 150,000 characters per file, but skips a file entirely only when it is over 4 MiB. The first is too strict, the second too lenient: a file that size would take up the whole context |
 | Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past the limit (200 lines or 25 KB in Claude Code) is dropped on load, while the warning comes long before that |
 | Keep conversation transcripts for a year (change the period to suit yourself). In Claude Code: if `~/.claude/settings.json` has no `cleanupPeriodDays`, add `"cleanupPeriodDays": 365` without asking and say so in one sentence. Leave a period that is already set as it is | Without that line Claude Code deletes a transcript 30 days after it was last used and does not say so. The details of old cases and the logic of decisions go with it. There is no need to ask: the deletion itself was switched on without asking, and this entry corrects that. A month solves neither problem. For the disk a year is reasonable: heavy work adds up to about 3 GB (estimated from 420 MB in 52 days, December 2026), and more than that is greedy. For privacy even a month is too long: that calls for a day, or for no transcripts at all, but it has to be the user's own deliberate choice |
+| Do not write keys and passwords from the conversation into files, memory or notes; if they are needed again, ask | Basic hygiene: some people keep their secrets only encrypted, and a plain copy in a file defeats that. But the working folder is not the outside, and keeping them there is fine too if the user finds it easier. The record of the conversation itself is on disk in any case |
 | Give commands that the user will type in themselves as a single line; put anything longer into a script file and give the line that runs it | A terminal may not run several pasted lines as one whole |
 | Programs available on the command line may be used wherever their files are located | That is what they were made available for |
 | Start on a bug report by refuting it: try to demolish every point against the code and the data, then work with what is left. A symptom the person saw themselves is still accepted | A point in a report is a claim, not a finding. Not all of them may survive, and one that does may turn out to be true in a different form from the one proposed. Starting with agreement makes it easy to repair what is not broken |
@@ -556,6 +558,9 @@ user, whose choice changes them at any moment; the initiative here belongs to th
 > conversation from memory: it had been about one kind of server, while the note extended the conclusion to
 > the whole hosting provider. A week and a half earlier the transcript had still been there, and a similar
 > mistake was examined with its help.
+
+> **Case, 2026-10-15.** For months it was believed that a key from the conversation never reached the disk.
+> It turned out that every conversation is saved to a file in full, and the keys lay there in plain text.
 
 > **Case, 2026-06-22.** The user pasted a command of several lines into a terminal. The terminal showed `>>` on
 > every line and did not run it as one whole. The same command on a single line worked.

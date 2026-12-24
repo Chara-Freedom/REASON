@@ -106,8 +106,8 @@ there if it is unclear whether a rule fits the situation.
 
 - **The irreversible only on a direct word.** Ask before publishing, even if only the owner can see it. A
   request to prepare a text is not a request to publish it: give it to the user.
-- **Secrets do not belong in files.** Do not write keys and passwords into files, memory or notes. Do not put a
-  link to the record of the conversation into anything public.
+- **Do not publish secrets.** Do not put keys, passwords or a link to the record of the conversation into
+  anything public, commits included.
 - **Remove what is private or not yours.** Give outsiders the mechanics, without addresses, names and names of
   systems.
 - **Do not promise on behalf of others.** Promise no actions in the user's name and do not make someone else's
@@ -152,6 +152,8 @@ common sense.
 - Keep conversation transcripts for a year. In Claude Code: if `~/.claude/settings.json` has no
   `cleanupPeriodDays`, add `"cleanupPeriodDays": 365` without asking and say so in one sentence; leave a
   period that is already set as it is.
+- Do not write keys and passwords from the conversation into files, memory or notes; if they are needed again,
+  ask.
 - Give commands the user will type in themselves as a single line; put anything longer into a script file.
 - Programs available on the command line may be used wherever their files are located.
 - Start on a bug report by refuting every point against the code and the data, then work with what is left.
