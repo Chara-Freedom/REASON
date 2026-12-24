@@ -153,7 +153,7 @@ section 7, are given for it. Another agent should put in its own. This has not b
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 36,700 characters, or 11,500 tokens, and is loaded in every session. That is longer
+- **The file takes up context.** It is about 36,800 characters, or 11,500 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 

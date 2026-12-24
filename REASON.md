@@ -449,8 +449,8 @@ depend on the user. Describe everything so that anyone can manage without them.
 This section is about mistakes in the notes themselves.
 
 - **Edit in place, do not pile up.** Before adding anything new, find what the whole project already says
-  about it, not just this file. Already said: do not add it. Contradicts: rewrite the old. Does not fit the
-  section: move it.
+  about it, including the file itself. Already said: do not add it. Contradicts: rewrite the old. Does not
+  fit the section: move it.
 
   > **Case, 2026-08-28.** For months the agent had been adding the new next to the old. The file held three
   > incompatible descriptions of one program, and a protection was listed as running a week after it had
