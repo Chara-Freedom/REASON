@@ -52,7 +52,7 @@ under the same names, but no cases and no explanations, and is a third of the si
 
 | | Full | Optimized |
 |---|---|---|
-| English | 11,800 tokens, 603 lines | 3,900 tokens, 177 lines |
+| English | 11,800 tokens, 603 lines | 3,900 tokens, 178 lines |
 | Russian | 14,500 tokens, 597 lines | 4,700 tokens, 172 lines |
 
 The tokens were measured on 2026-12-24 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
@@ -63,7 +63,7 @@ them in neither (checked on 2026-12-23):
 
 | Size in the documentation | Full (English / Russian) | Optimized (English / Russian) |
 |---|---|---|
-| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 603 / 597 | ✅ 177 / 172 |
+| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 603 / 597 | ✅ 178 / 172 |
 | [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 11,800 / 14,500 | ✅ 3,900 / 4,700 |
 
 - **`CLAUDE.md`.** According to the documentation, a file over 200 lines takes up more context, and the agent
@@ -154,7 +154,7 @@ section 7, are given for it. Another agent should put in its own. This has not b
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 37,700 characters, or 11,800 tokens, and is loaded in every session. That is longer
+- **The file takes up context.** It is about 37,800 characters, or 11,800 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 

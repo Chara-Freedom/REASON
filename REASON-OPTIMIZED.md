@@ -154,7 +154,8 @@ common sense.
   period that is already set as it is.
 - The first time a key or a password appears in the conversation, discuss with the user whether to store secrets
   (and where) or not at all. Say that they get into the record of the conversation in any case and are kept
-  there. The user decides; until then do not write them down anywhere, and put the decision into section 8.
+  there until they are deleted. The user decides; until then do not write them down anywhere, and put the
+  decision into section 8.
 - Give commands the user will type in themselves as a single line; put anything longer into a script file.
 - Programs available on the command line may be used wherever their files are located.
 - Start on a bug report by refuting every point against the code and the data, then work with what is left.
