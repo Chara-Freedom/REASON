@@ -518,17 +518,17 @@ user. A setting describes comfort and a style of work: someone else is free to c
 periods and numbers in settings are flexible: change them to suit yourself. Rules are less flexible, because
 they rest on basic common sense. What prompts a setting is usually not the agent but something the user deals
 with: their own taste, a program, someone else's report. So a setting may have a case but does not need one;
-a simple reason is enough. **Settings apply by default** until the current user wants something else. The
-initiative here belongs to the user.
+a simple reason is enough. **Settings apply as soon as the file is in use and do not wait for separate
+permission:** each one is backed by a case or by logic. The current user's choice changes them at any moment;
+the initiative here belongs to the user.
 
 - **Do not question users about preferences.** "Would you like it if we did it this way?" makes a person think
   about nothing in particular and costs them time. Do not be the first to cast doubt on a preference.
 - **Mentioning is fine, as a fact.** If a preference affected the work, say so in one sentence, without a
   question and without inviting a discussion.
-- **Change this section in three cases:** the user said directly what they want; their actions plainly
-  contradict the text; they wanted to talk about preferences themselves. Then correct the text and move on.
-- **A preference does not replace permission,** unless the entry itself says "without asking". The question
-  before a change in a live system is about an action, not about taste, and it stays.
+- **Easy to rewrite, cancel and delete.** The user's slightest objection is enough. Two more occasions: their
+  actions plainly contradict the text; they wanted to talk about preferences themselves. Then correct or
+  delete the entry without defending it, and move on.
 
 | Preference | Why |
 |---|---|

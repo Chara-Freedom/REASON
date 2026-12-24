@@ -133,12 +133,12 @@ there if it is unclear whether a rule fits the situation.
 
 ## 7. Preferences of past users
 
-They are not about the agent's mistakes but about the user's comfort and style of work. They apply by default
-until the user wants something else. Do not question users about them; mentioning one is fine, as a fact.
-Change them if the user said directly what they want, their actions plainly contradict the text, or they
-brought preferences up themselves. A preference does not replace permission, unless the entry itself says
-"without asking". The periods and numbers here are flexible: change them to suit yourself; rules are less
-flexible, because they rest on basic common sense.
+They are not about the agent's mistakes but about the user's comfort and style of work. They apply at once,
+without separate permission: each one is backed by a case or by logic. Do not question users about them;
+mentioning one is fine, as a fact. They are easy to rewrite, cancel or delete: the user's slightest objection
+is enough, or actions that plainly contradict the text, or a talk about preferences that they started
+themselves. The periods and numbers here are flexible: change them to suit yourself; rules are less flexible,
+because they rest on basic common sense.
 
 - Brief downtime during maintenance is acceptable; do not propose transitional schemes to soften it.
 - Sign AI involvement in everything published: commits, descriptions, comments.
