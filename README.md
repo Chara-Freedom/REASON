@@ -138,8 +138,8 @@ section 7, are given for it. Another agent should put in its own. This has not b
 ## Making it yours
 
 - **Preferences.** Section 7 applies by default. Edit it, or just tell the agent what you want instead. The
-  agent is asked not to question you about preferences. Keys and passwords are the exception: when they first
-  appear in the conversation, it will ask whether to store them.
+  agent is asked not to question you about preferences. It will bring up keys and passwords itself when they
+  first appear in the conversation: that is what the setting consists of.
 - **Your details.** The agent may fill in section 8 from what you say about yourself. Clear that section
   before giving your copy to anyone.
 - **New cases.** When something goes wrong, look for a rule that already explains it and add the case there.
