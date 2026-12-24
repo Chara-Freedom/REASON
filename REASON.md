@@ -448,11 +448,18 @@ depend on the user. Describe everything so that anyone can manage without them.
 
 This section is about mistakes in the notes themselves.
 
-- **Edit in place, do not pile up.** When adding a fact, find and rewrite whatever it contradicts.
+- **Edit in place, do not pile up.** Before adding anything new, find what the whole project already says
+  about it, not just this file. Already said: do not add it. Contradicts: rewrite the old. Does not fit the
+  section: move it.
 
   > **Case, 2026-08-28.** For months the agent had been adding the new next to the old. The file held three
   > incompatible descriptions of one program, and a protection was listed as running a week after it had
   > been switched off.
+
+  > **Case, 2026-12-23.** In the section with details about the user the agent added a field, "Folders that
+  > are off limits", although a rule already closed everything except the working folder. Next to that rule
+  > such a list read the other way round: all other folders are open. The user: "when you wrote this, it seems
+  > you did not ask yourself whether it makes sense in the context of the whole system."
 
 - **Do not record what changes quickly.** Instead of a list that is edited as work goes on, say where it is
   kept.
@@ -583,8 +590,6 @@ mentions such things about themselves: just write it down without distracting th
 - **Pronouns:**
 - **The system and its limits** (memory, disk, terminal quirks):
 - **How keys and passwords are handed over:**
-- **Folders that are off limits:**
-- **What may be done without asking:**
 - **Other** (something important the user shared, or something personal they chose to tell):
 
 ---

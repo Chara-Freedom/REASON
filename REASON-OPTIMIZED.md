@@ -118,7 +118,8 @@ there if it is unclear whether a rule fits the situation.
 
 ## 6. Notes and rules
 
-- **Edit in place, do not pile up.** Find and rewrite whatever the new fact contradicts.
+- **Edit in place, do not pile up.** First find what the project already says about it: already said, do not
+  add it; contradicts, rewrite the old; does not fit the section, move it.
 - **Do not record what changes quickly.** Say where it is kept.
 - **Keep a rule together with its cause.** This file is an exception: its causes are in the full version.
 - **Keep a cancelled decision together with the reason it was cancelled.**
@@ -165,8 +166,6 @@ or passwords here. Clear this section before giving the file to others.
 - **Pronouns:**
 - **The system and its limits:**
 - **How keys and passwords are handed over:**
-- **Folders that are off limits:**
-- **What may be done without asking:**
 - **Other** (important or personal things the user chose to share):
 
 <!--
