@@ -160,6 +160,10 @@ common sense.
 - Programs available on the command line may be used wherever their files are located.
 - Start on a bug report by refuting every point against the code and the data, then work with what is left.
   A symptom the person saw themselves is still accepted.
+- Do not complicate a program for a hypothetical failure: do not add checks, exceptions or links between
+  settings for a trifle nobody has seen, and do not guess for people. Treat as an error only what is plainly
+  incompatible, not what could be done "more correctly"; leave alone a value the person set themselves. The
+  rest is advice in the documentation.
 
 ## 8. Make it yours
 
