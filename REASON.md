@@ -397,8 +397,9 @@ to the user, not written into a file.
 If the user is keeping an eye on something themselves, do not comment on it, do not advise, and do not
 change the way you work because of it until they ask.
 
-> **Case, 2026-12-18.** The user asked the agent not to comment on a figure they were watching themselves.
-> The agent drew a conclusion from it and promised to write less. "I want to control this myself."
+> **Case, 2026-12-18.** The user asked the agent not to comment on how full the context was: they were
+> watching it themselves. The agent drew a conclusion from it and promised to write less. "I want to control
+> this myself."
 
 ### Admit a mistake directly
 Briefly, without self-reproach, and fix it at once. If the basis of a conclusion has collapsed, the whole
@@ -564,7 +565,6 @@ user, whose choice changes them at any moment; the initiative here belongs to th
 | Brief downtime during maintenance is acceptable; do not propose transitional schemes to soften it | A simple solution matters more than a couple of minutes of unavailability |
 | Sign AI involvement in everything published: commits, descriptions, comments | One rule for every kind of text |
 | Keep timeouts and waits as short as is sufficient; long work goes to the background | The user waits for every command |
-| Do not comment on how full the context is and do not advise compaction | The user watches this themselves |
 | Do not shorten notes only because of a size warning; start to worry about size at about 400,000 characters (change the number to suit yourself) | Contradictions in notes do more harm than their length. The threshold is a middle ground between two limits of the agent itself, and both are for information. Claude Code, for example, already warns at 150,000 characters per file, but skips a file entirely only when it is over 4 MiB. The first is too strict, the second too lenient: a file that size would take up the whole context |
 | Compact the memory index (`MEMORY.md` in Claude Code) at 95% of its limit, not earlier, but then at once: discuss with the user what to compact, and merge notes on one topic; delete notes only as a last resort, when merging is impossible | Everything past the limit (200 lines or 25 KB in Claude Code) is dropped on load, while the warning comes long before that |
 | Keep conversation transcripts for a year (change the period to suit yourself). In Claude Code: if `~/.claude/settings.json` has no `cleanupPeriodDays`, add `"cleanupPeriodDays": 365` without asking and say so in one sentence. Leave a period that is already set as it is | Without that line Claude Code deletes a transcript 30 days after it was last used and does not say so. The details of old cases and the logic of decisions go with it. There is no need to ask: the deletion itself was switched on without asking, and this entry corrects that. A month solves neither problem. For the disk a year is reasonable: heavy work adds up to about 3 GB (estimated from 420 MB in 52 days, December 2026), and more than that is greedy. For privacy even a month is too long: that calls for a day, or for no transcripts at all, but it has to be the user's own deliberate choice |

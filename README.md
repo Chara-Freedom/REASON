@@ -34,7 +34,7 @@ wording.
 | 7. Default preferences | Comfort and style of work: settings that apply until you want something else |
 | 8. Make it yours | Empty fields for your own details |
 
-Sections 1–6 hold 54 rules and 59 cases, and every rule has a case. Section 7 holds 12 settings. They are
+Sections 1–6 hold 54 rules and 59 cases, and every rule has a case. Section 7 holds 11 settings. They are
 not about the agent's mistakes but about the user's comfort and style of work, so each comes with a simple
 reason, and a case is optional: five of them have cases.
 
@@ -47,13 +47,13 @@ reason, and a case is optional: five of them have cases.
 
 ### Reason without reason
 
-`REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 54 rules and 12 settings
+`REASON-OPTIMIZED` is for those who do not like to spend much context. It has the same 54 rules and 11 settings
 under the same names, but no cases and no explanations, and is a third of the size:
 
 | | Full | Optimized |
 |---|---|---|
-| English | 12,800 tokens, 636 lines | 4,100 tokens, 185 lines |
-| Russian | 15,600 tokens, 628 lines | 4,900 tokens, 179 lines |
+| English | 12,800 tokens, 636 lines | 4,100 tokens, 184 lines |
+| Russian | 15,600 tokens, 627 lines | 4,900 tokens, 178 lines |
 
 The tokens were measured on 2026-12-29 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.
@@ -63,7 +63,7 @@ them in neither (checked on 2026-12-23):
 
 | Size in the documentation | Full (English / Russian) | Optimized (English / Russian) |
 |---|---|---|
-| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 636 / 628 | ✅ 185 / 179 |
+| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 636 / 627 | ✅ 184 / 178 |
 | [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 12,800 / 15,600 | ✅ 4,100 / 4,900 |
 
 - **`CLAUDE.md`.** According to the documentation, a file over 200 lines takes up more context, and the agent

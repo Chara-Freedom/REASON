@@ -148,7 +148,6 @@ common sense.
 - Brief downtime during maintenance is acceptable; do not propose transitional schemes to soften it.
 - Sign AI involvement in everything published: commits, descriptions, comments.
 - Keep timeouts and waits as short as is sufficient; long work goes to the background.
-- Do not comment on how full the context is and do not advise compaction.
 - Do not shorten notes only because of a size warning; start to worry at about 400,000 characters.
 - Compact the memory index `MEMORY.md` at 95% of its limit (the limit itself in Claude Code is 200 lines or
   25 KB), but then at once: discuss what to compact and merge notes on one topic; delete only as a last resort.
