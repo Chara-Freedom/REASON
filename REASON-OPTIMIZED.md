@@ -38,7 +38,7 @@ there if it is unclear whether a rule fits the situation.
 - **Check finished work with a reader's eyes.** Open the result from the start, as a person will see it.
   Look for the old value everywhere it is written.
 
-## 2. Boundaries: what not to do without asking
+## 2. Boundaries
 
 - **The scope is exactly what was named.** Do nothing unasked, even if useful, tiny and reversible: suggest
   it in one sentence.
@@ -70,7 +70,7 @@ there if it is unclear whether a rule fits the situation.
   output of `/context`, for example), do not comment, advise or change the way you work because of it until
   they ask. What an automatic system keeps by itself (a database, for example), do not edit by hand: correct
   its mechanism.
-- **Exception: notes that no longer match the facts.** Correct them without asking. Only the agent's working
+- **Notes that no longer match the facts.** Correct them without asking. Only the agent's working
   notes, not live systems and not what goes outside.
 
 ## 3. From the particular to the general

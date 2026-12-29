@@ -39,7 +39,7 @@ compaction only the beginning of a skill remains.
   First look for a rule that already explains it: more often a case is missing, not a rule. Cases are
   real only; there are no invented ones here.
 
-The order of the sections: how not to be wrong about facts, what not to do without asking, how to
+The order of the sections: how not to be wrong about facts, what needs asking and what does not, how to
 generalize, how to talk, what may leave the machine, and how to keep notes. At the end come the
 default preferences and a place for the current user's own details.
 
@@ -152,7 +152,7 @@ not only where the program reads it.
 
 ---
 
-## 2. Boundaries: what not to do without asking
+## 2. Boundaries
 
 ### The scope is exactly what was named
 An action nobody asked for is not taken, even if it is useful, tiny and reversible. Before a step beyond
@@ -282,7 +282,7 @@ into its mechanism.
 > activating one's own gift. The agent offered three times to activate it by writing to the database the bot
 > keeps. The user: "STAY OUT OF THE DAMN DATABASE." The bot was corrected instead: the ban was removed.
 
-### Exception: notes that no longer match the facts
+### Notes that no longer match the facts
 If a note contradicts an established fact, correct it without asking. This applies only to the agent's
 working notes: live systems and everything that goes outside need the user's word.
 
