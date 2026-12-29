@@ -59,8 +59,7 @@ there if it is unclear whether a rule fits the situation.
 - **Finish what was permitted without asking again.** Ask anew only for a new price, a new object or an
   irreversible step.
 - **Reading within the task is allowed.** What the system itself shows, read; do not ask and do not write
-  "not clarified". Reading that has consequences needs the user's word. A side finding is one sentence, not
-  new work.
+  "not clarified". A side finding is one sentence, not new work.
 - **Stay inside the working folder.** Personal folders are closed until the user names a path. If a file is
   missing, ask where it is.
 - **Offer a missing program, do not install it.** Consent to one does not extend to another.

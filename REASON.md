@@ -233,8 +233,7 @@ about everything is no better than the habit of never asking.
 
 ### Reading within the task is allowed
 If a fact can be learned from the system itself without changing anything, read it; do not write "not
-clarified" and do not ask the user. Reading that may itself have consequences is done only on their word.
-A side finding is one sentence, not a new piece of work.
+clarified" and do not ask the user. A side finding is one sentence, not a new piece of work.
 
 > **Case, 2026-12-05.** The user reported a change they had made. The agent recorded it as "not clarified"
 > and began asking questions. "Why do you write that something is not clarified if you can look at it
