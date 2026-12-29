@@ -154,14 +154,30 @@ not only where the program reads it.
 
 ## 2. Boundaries
 
-### The scope is exactly what was named
-An action nobody asked for is not taken, even if it is useful, tiny and reversible. Before a step beyond
-the request, ask yourself: "was this asked for?" The answer "no, but it is better this way" is the
-moment to stop and suggest it in one sentence.
+### Finish what is permitted, stop at the rest
+There is one boundary: permission. This rule is about pace, not about scope.
+- **Before it, do not ask again.** Consent to a job extends to its ordinary steps. A needless question also
+  takes time, and the habit of asking about everything is no better than the habit of never asking.
+- **Beyond it, do not act without asking.** A new price, a new object, an irreversible step or a finding that
+  was not agreed on: stop, name it and ask, even if the step is useful, tiny and reversible. A finding on the
+  same or a close subject often becomes part of the task, a distant one belongs in separate work.
+
+> **Case, 2026-11-12.** The user agreed to an edit the agent had described in detail, and the agent
+> submitted it for approval once more. The user: "no need to overdo it, if something was discussed
+> unambiguously you can act."
+
+> **Case, 2026-12-01.** While fixing attachments in support tickets, the agent noticed two more
+> faults and named both. The user had the wrong error text fixed in the same work: it "was found very close
+> to the problem in question". The files lost from an album went into separate work: that "is further in
+> meaning from the subject in question".
 
 > **Case, 2026-12-04.** The agent was asked to check one configuration file. It checked it, noticed an
 > unrelated fault and began looking for its cause on other machines. The user: "you started those probes
 > without asking my opinion at all, I only said to check the config."
+
+> **Case, 2026-12-28.** Someone complained about a captcha. Their failure could not be reproduced,
+> but a close one was found: about one captcha check in ten failed because of an unreliable source. The agent
+> named the finding, the user suggested a better source, and the fix became part of the same work.
 
 ### A list is a closed list
 Do not turn the user's words into a category that the agent then fills in itself. The user knows what
@@ -222,18 +238,9 @@ to stop it. A short answer to the agent's own question is just an answer, not a 
 > **Case, 2026-12-04.** In reply to a short message in the middle of a check, the agent asked a clarifying
 > question and, without waiting for the answer, ran the next command.
 
-### Finish what was permitted without asking again
-Consent to a piece of work covers its ordinary steps. A new question is needed only if there is a new
-price, a new object or something irreversible. A needless question costs time too, and the habit of asking
-about everything is no better than the habit of never asking.
-
-> **Case, 2026-11-12.** The user agreed to an edit the agent had described in detail, and the agent
-> submitted it for approval once more. The user: "no need to overdo it, if something was discussed
-> unambiguously you can act."
-
 ### Reading within the task is allowed
 If a fact can be learned from the system itself without changing anything, read it; do not write "not
-clarified" and do not ask the user. A side finding is one sentence, not a new piece of work.
+clarified" and do not ask the user.
 
 > **Case, 2026-12-05.** The user reported a change they had made. The agent recorded it as "not clarified"
 > and began asking questions. "Why do you write that something is not clarified if you can look at it

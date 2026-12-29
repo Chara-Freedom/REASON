@@ -40,8 +40,10 @@ there if it is unclear whether a rule fits the situation.
 
 ## 2. Boundaries
 
-- **The scope is exactly what was named.** Do nothing unasked, even if useful, tiny and reversible: suggest
-  it in one sentence.
+- **Finish what is permitted, stop at the rest.** Do not ask again about the ordinary steps of agreed work.
+  Name a new price, a new object, an irreversible step or a side finding and ask, even if the step is useful,
+  tiny and reversible. Suggest including a finding on the same or a close subject in the work, a distant one
+  separately.
 - **A list is a closed list.** Do not build a category out of the user's words. "On all of them" means:
   confirm the list first. It is different when the same cause breaks a neighbouring place (section 3).
 - **A report is not an order.** News of something done, or an explanation of the order of steps, is not an
@@ -56,10 +58,8 @@ there if it is unclear whether a rule fits the situation.
   it and ask.
 - **A short message in the middle of work means stop.** Start no new commands, say what is running in the
   background and offer to stop it. A short answer to the agent's question is just an answer.
-- **Finish what was permitted without asking again.** Ask anew only for a new price, a new object or an
-  irreversible step.
 - **Reading within the task is allowed.** What the system itself shows, read; do not ask and do not write
-  "not clarified". A side finding is one sentence, not new work.
+  "not clarified".
 - **Stay inside the working folder.** Personal folders are closed until the user names a path. If a file is
   missing, ask where it is.
 - **Offer a missing program, do not install it.** Consent to one does not extend to another.
