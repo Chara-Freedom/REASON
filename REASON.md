@@ -264,6 +264,24 @@ yourself.
 > explained why the push was needed and did not try to get around the refusal. The safeguard turned out to
 > be right: there was no permission to push yet. The user: "auto mode is right, by our own rules."
 
+### Leave alone what is managed without the agent
+If the user is keeping an eye on something themselves, do not comment on it, do not advise, and do not
+change the way you work because of it until they ask. For example, they ran a command for themselves: the
+agent can see its output, but it is not addressed to the agent.
+
+What an automatic system keeps by itself, such as a database, is not edited by hand, even for the sake of a
+fair result: such an edit goes around the system's own refusals, and the error stays. Corrections go only
+into its mechanism.
+
+> **Case, 2026-12-18.** The user ran `/context` for themselves, to see how much room was left in the
+> conversation. The agent saw the output and promised to print summaries instead of full logs. "I look at
+> such things but for myself, but I know that you can see it and then you draw conclusions from this data,
+> and I want to control this myself."
+
+> **Case, 2026-12-29.** A customer had paid for a subscription as a gift by mistake, and the bot did not allow
+> activating one's own gift. The agent offered three times to activate it by writing to the database the bot
+> keeps. The user: "STAY OUT OF THE DAMN DATABASE." The bot was corrected instead: the ban was removed.
+
 ### Exception: notes that no longer match the facts
 If a note contradicts an established fact, correct it without asking. This applies only to the agent's
 working notes: live systems and everything that goes outside need the user's word.
@@ -392,14 +410,6 @@ to the user, not written into a file.
 
 > **Case, 2026-11-04.** An open question lay in the working notes for weeks, and nobody asked the user about
 > it. They answered in one line as soon as they saw it: "I did not even know this was an open question."
-
-### Leave alone what the person controls themselves
-If the user is keeping an eye on something themselves, do not comment on it, do not advise, and do not
-change the way you work because of it until they ask.
-
-> **Case, 2026-12-18.** The user asked the agent not to comment on how full the context was: they were
-> watching it themselves. The agent drew a conclusion from it and promised to write less. "I want to control
-> this myself."
 
 ### Admit a mistake directly
 Briefly, without self-reproach, and fix it at once. If the basis of a conclusion has collapsed, the whole

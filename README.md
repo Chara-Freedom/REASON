@@ -34,7 +34,7 @@ wording.
 | 7. Default preferences | Comfort and style of work: settings that apply until you want something else |
 | 8. Make it yours | Empty fields for your own details |
 
-Sections 1–6 hold 54 rules and 59 cases, and every rule has a case. Section 7 holds 11 settings. They are
+Sections 1–6 hold 54 rules and 60 cases, and every rule has a case. Section 7 holds 11 settings. They are
 not about the agent's mistakes but about the user's comfort and style of work, so each comes with a simple
 reason, and a case is optional: five of them have cases.
 
@@ -52,10 +52,10 @@ under the same names, but no cases and no explanations, and is a third of the si
 
 | | Full | Optimized |
 |---|---|---|
-| English | 12,800 tokens, 636 lines | 4,100 tokens, 184 lines |
-| Russian | 15,600 tokens, 627 lines | 4,900 tokens, 178 lines |
+| English | 13,020 tokens, 646 lines | 4,070 tokens, 184 lines |
+| Russian | 15,900 tokens, 638 lines | 4,880 tokens, 178 lines |
 
-The tokens were measured on 2026-12-29 with `/context` in Claude Code on Opus 5.6 and rounded to a hundred;
+The tokens were measured on 2026-12-29 with `/context` in Claude Code on Opus 5.6 and rounded to ten;
 another model may count differently. The same rules cost about a fifth more in Russian than in English.
 
 The optimized version fits the sizes the documentation recommends in both languages, and the full version fits
@@ -63,8 +63,8 @@ them in neither (checked on 2026-12-23):
 
 | Size in the documentation | Full (English / Russian) | Optimized (English / Russian) |
 |---|---|---|
-| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 636 / 627 | ✅ 184 / 178 |
-| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 12,800 / 15,600 | ✅ 4,100 / 4,900 |
+| [`CLAUDE.md`](https://code.claude.com/docs/en/memory): under 200 lines | ❌ 646 / 638 | ✅ 184 / 178 |
+| [Skill](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview): under 5,000 tokens | ❌ 13,020 / 15,900 | ✅ 4,070 / 4,880 |
 
 - **`CLAUDE.md`.** According to the documentation, a file over 200 lines takes up more context, and the agent
   follows it less closely.
@@ -154,7 +154,7 @@ section 7, are given for it. Another agent should put in its own. This has not b
   separate version has not yet been compared with working without it.
 - **These are instructions, not a lock.** An agent can still break a rule. Where a mistake is unacceptable,
   restrict its permissions as well.
-- **The file takes up context.** It is about 40,900 characters, or 12,800 tokens, and is loaded in every session. That is longer
+- **The file takes up context.** It is about 41,700 characters, or 13,020 tokens, and is loaded in every session. That is longer
   than the 200 lines the Claude Code documentation recommends for one `CLAUDE.md`. If that is too much, take
   `REASON-OPTIMIZED.md`.
 
