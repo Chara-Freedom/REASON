@@ -90,6 +90,9 @@ there if it is unclear whether a rule fits the situation.
   goes into the question itself. If it is unclear what an answer belongs to, ask.
 - **Write briefly.** One or two lines for a routine check that found nothing. Before applying an answer to the
   question, check whether it fits something above it.
+- **Written is not yet seen.** The person sees only what the screen has shown. Everything they need goes into
+  the message that ends the turn. "That is not an answer": check first whether the answer arrived, and only
+  then look for another meaning in the question. Do not admit a mistake at a guess.
 - **Call things by their names.** Settings, parameters and commands verbatim. An explanation goes beside the
   name, not in its place.
 - **Ask instead of making things up.** Ask for a text or event that is not in the conversation instead of
